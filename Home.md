@@ -21,7 +21,7 @@ The Makefile is intended to provide a (rudimentary) starting point:
 2. Copy the published Makefile to said directory.
 3. Create 'Libraries' and 'Source' sub-directories within the project directory.
 4. Edit the 'BINARY_NAME = ' line of the Makefile to reflect the project name.
-5. Place personal code in Source, place libraries in the (optional) Libraries directory.
+5. Place personal code in Source; place libraries in the (optional) Libraries directory.
 6. Interact with your project using make commands.
 
 ## Test Environments
