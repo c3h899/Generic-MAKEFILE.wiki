@@ -6,7 +6,7 @@ This project is derivative of the Makefile published by PJRC: <https://www.pjrc.
 However, much as changed due to the difference in target platforms.
 
 # Limitations
-This project, in its present form, is explicitly intended for C/CPP projects. Further development is desired/an open request to those more knowledgeable than myself to contribute 
+This project, in its present form, is explicitly intended for C/CPP projects. Further development is desired. An open request to those more knowledgeable than myself to contribute is extended.
 
 # Tools
 1. GNU Compiler Collection (GCC)
