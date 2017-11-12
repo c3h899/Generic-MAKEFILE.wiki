@@ -6,6 +6,9 @@ Default recipe. Invokes the 'info' recipe and compiles the project. Does not rec
 ## clean
 Purges the compiled project binary and all object files (*.d, *.o) from the project directory. 
 
+## dirs
+Constructs the expected source and library directories (mkdir).
+
 ## info
 Displays simple version information to the console. Specifically, prints target build version, optimization level, target OS, compiler versions, and linker version.
 
