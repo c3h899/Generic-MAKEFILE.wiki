@@ -1,7 +1,7 @@
 # About
 This project is intended as a starting point for individuals, such as myself, whom do not want to learn/relearn the GNU tool chain as a barrier to their efforts to engage in programming/software development. While learning these tools is valuable, it is believed that they can provided a prohibitive barrier to those whom are getting started.
 
-This project is derivative of the Makefile published by PJRC: <https://www.pjrc.com/teensy/gcc.html> 
+This project is derivative of the Makefile published by PJRC: <https://www.pjrc.com/teensy/gcc.html> , however, it is believed this project is sufficiently unique from its parent to warrant independent distribution under a MIT licences.
 
 However, much as changed due to the difference in target platforms.
 
